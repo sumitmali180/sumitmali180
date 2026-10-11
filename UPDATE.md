@@ -1,15 +1,14 @@
-# REDLINE v4 — what to update
+# Sumit Mali Profile v5 — Setup & Info
 
-Upload `README.md` and all five files in `assets/` from this ZIP into the root of `Ug0510/Ug0510`, replacing the old copies. The README already uses `?v=4` to refresh cached images.
+Upload `README.md` and all five files in `assets/` into the root of `sumitmalicodes/sumitmalicodes`. The README uses `?v=5` to refresh cached images.
 
-Changes:
-- Removed the contribution-city section completely.
-- Added Instagram: https://www.instagram.com/grow.with_udit/ with a Simple Icons brand mark and a matching, spacious fourth link card.
-- Uses your exact `id-removebg-preview.png` and `righ_pointing-removebg-preview.png` transparencies directly, without custom silhouette masks or regenerated faces.
-- Preserves the blue/red design, role carousel, orbital stack, ID drop and natural continuous swing, light sweep, counters, and link-arrow motion.
+### Personalization & Updates:
+- **Profile & Branding**: Configured for Sumit Mali — Full Stack .NET Developer at JDIT Business Solutions Pvt. Ltd.
+- **Visuals & Portrait**: Embedded high-resolution transparent portrait cutout from `https://sumitmali.vercel.app/` directly across `hero.svg`, `about-life.svg`, `id-dashboard.svg`, and `connect.svg`.
+- **Tech Stack**: Updated `stack.svg` with C#, ASP.NET Core, Angular, React, TypeScript, SQL Server, Azure, and Microservices.
+- **Projects & Works**: Updated to feature SmartOps Enterprise Management System, NexaCare Healthcare Management Portal, Myntra Clone, and Portfolio Website.
+- **Social & Connect Links**: Updated contact cards to LinkedIn (`sumit-mali-19092001`), GitHub (`sumitmalicodes`), Portfolio (`sumitmali.vercel.app`), and Email (`sumitamali180@gmail.com`).
+- **Dashboard Metrics**: Updated ID Dashboard pass and counters to reflect 40+ months professional experience, 18 public repositories, and core tech competencies.
 
-If you installed the earlier contribution setup, you can delete `.github/workflows/profile-3d.yml` and the `profile-3d-contrib/` folder; this version does not reference them.
+No separate image upload is needed as assets are directly embedded into the SVGs. Real clickable links are provided in `README.md` below the image embeds.
 
-No separate PNG or font upload is needed. Assets are embedded in the SVG files. Real clickable social links are included below the SVG because GitHub image embeds cannot expose the links inside an SVG.
-
-Public stats remain the October 2, 2026 snapshot. Font licenses are in `licenses/`. The project has been checked in Chromium as SVG images, with static fallbacks and multiple animation timestamps. GitHub publishing has not been performed.

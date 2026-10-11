@@ -1,30 +1,30 @@
-<!-- Copy this folder's contents into the root of Ug0510/Ug0510. -->
+<!-- Copy this folder's contents into the root of sumitmalicodes/sumitmalicodes. -->
 <p align="center">
-  <img src="./assets/hero.svg?v=4" width="100%" alt="Hi, I'm Udit Gupta — SDE at Amazon, Bengaluru. Building scalable software and helping engineers crack tech careers." />
+  <img src="./assets/hero.svg?v=5" width="100%" alt="Hi, I'm Sumit Mali — Full Stack .NET Developer. Building scalable, secure, and high-performance web solutions." />
 </p>
 
-<img src="./assets/about-life.svg?v=4" width="100%" alt="Modern web and app development, AI and cloud integration, community mentorship. Beyond work: creating tech content, 1:1 career mentorship, and competitive programming." />
+<img src="./assets/about-life.svg?v=5" width="100%" alt="Modern web and enterprise development, .NET Core, Angular, React, and Azure cloud integration. From concept to cloud deployment." />
 
-<img src="./assets/stack.svg?v=4" width="100%" alt="My stack: Java, TypeScript, Python, React, Next.js, Node.js, Express, AWS, and LLM APIs." />
+<img src="./assets/stack.svg?v=5" width="100%" alt="My stack: C#, ASP.NET Core, Angular, React, TypeScript, SQL Server, Azure, and Microservices." />
 
 ### Things I've built
 
 | Project | What it does | Focus |
 | :--- | :--- | :--- |
-| **UGoAWS** | AI-powered AWS Console Assistant | Cloud + AI |
-| [**Expressive Hands**](https://github.com/Ug0510/Expressive-Hands) | National Tech Day winning IoT sign language tool | Accessibility + IoT |
-| [**Ultimate Genius**](https://github.com/Ug0510/UltimateGenius-Game-App) | Gamified AI learning platform | Learning + AI |
+| **SmartOps Enterprise** | Cloud-based enterprise management platform automating HR, Finance, Inventory, and Employee workflows | ASP.NET Core + Angular + Azure |
+| **NexaCare Healthcare Portal** | Healthcare management platform for patient registration, appointments, medical records, and billing | .NET Core + React + SQL Server |
+| [**Myntra Clone**](https://github.com/sumitmali180/Myntra) | Full-stack e-commerce web application with product catalogs, responsive UI, and seamless cart management | React + JavaScript + Web |
+| [**Portfolio Website**](https://sumitmali.vercel.app/) | Interactive portfolio showcasing selected enterprise works, modern architecture, and interactive design | Next.js + React + Tailwind CSS |
 
-<img src="./assets/id-dashboard.svg?v=4" width="100%" alt="Udit's builder ID and public dashboard. 37 Topmate bookings, 50 public repositories, 12 received repo stars. Snapshot: October 2, 2026." />
+<img src="./assets/id-dashboard.svg?v=5" width="100%" alt="Sumit Mali's builder ID and public dashboard. Full Stack .NET Developer at JDIT Business Solutions. Snapshot: October 6, 2026." />
 
-<img src="./assets/connect.svg?v=4" width="100%" alt="Let's build what's next. Connect on LinkedIn, watch Grow with Udit on YouTube, follow @grow.with_udit on Instagram, or book a Topmate session using the links below." />
+<img src="./assets/connect.svg?v=5" width="100%" alt="Let's build what's next. Connect on LinkedIn, explore repositories on GitHub, visit sumitmali.vercel.app, or reach out via email." />
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/udit-gupta-ug0510/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://www.youtube.com/@growwith_udit">YouTube — Grow with Udit</a> &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/grow.with_udit/">Instagram — @grow.with_udit</a> &nbsp;·&nbsp;
-  <a href="https://topmate.io/udit_gupta5">Book a 1:1 on Topmate</a> &nbsp;·&nbsp;
-  <a href="https://leetcode.com/u/udit0510/">LeetCode</a>
+  <a href="https://sumitmali.vercel.app/">Portfolio Website</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/sumit-mali-19092001/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/sumitmalicodes">GitHub — @sumitmalicodes</a> &nbsp;·&nbsp;
+  <a href="mailto:sumitamali180@gmail.com">Email Me</a>
 </p>
 
-<p align="center"><sub>Curious by default. Building with intent.</sub></p>
+<p align="center"><sub>Engineering scalable solutions. From concept to cloud deployment.</sub></p>

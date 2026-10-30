@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://sumiatmali.vercel.app/">Portfolio Website</a> &nbsp;·&nbsp;
-  <a href="https://github.com/sumitmalicodes">GitHub — @sumitmalicodes</a> &nbsp;·&nbsp;
+  <a href="https://github.com/sumitmali180">GitHub — @sumitmali180</a> &nbsp;·&nbsp;
   <a href="mailto:sumitamali180@gmail.com">Email Me</a>
 </p>
 

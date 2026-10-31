@@ -17,4 +17,4 @@
   <a href="mailto:sumitamali180@gmail.com">Email Me</a>
 </p>
 
-<p align="center"><sub>Engineering scalable solutions. From concept to cloud deployment.</sub></p>
+

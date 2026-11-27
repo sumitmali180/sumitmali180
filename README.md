@@ -22,9 +22,10 @@
 <h3 align="center">Featured Work</h3>
 
 <p align="center">
-  <a href="https://github.com/sumitmali180/SmartOps-Enterprise-System"><strong>SmartOps-Enterprise-System</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/sumitmali180/NexaCare-Healthcare-Portal"><strong>NexaCare-Healthcare-Portal</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/sumitmali180/Myntra-Fullstack-Clone"><strong>Myntra-Fullstack-Clone</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/sumitmali180/Buybee"><strong>BuyBee</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/sumitmali180/PageMind"><strong>PageMind</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/sumitmali180/HRMS"><strong>HRMS</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/sumitmali180/youtube-quick-controls"><strong>youtube-quick-controls</strong></a> &nbsp;·&nbsp;
   <a href="https://sumitamali.vercel.app/"><strong>Portfolio</strong></a>
 </p>
 
